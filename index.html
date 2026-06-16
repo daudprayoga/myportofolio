@@ -108,128 +108,134 @@
               <h3><b>Work Experience</b></h3>
             </div>
 
-            <div class="accordion accordion-wrapper" id="accordionExperience">
+            <div class="accordion accordion-wrapper experience-accordion" id="accordionExperience">
 
-              <div class="accordion" id="accordionExperience">
+              <!-- Item 1 -->
+              <div class="card plain accordion-item mb-4">
+                <div class="card-header p-0" id="headingBiyantie1">
+                  <button
+                    class="accordion-button collapsed d-flex align-items-center justify-content-between w-100"
+                    type="button" data-bs-toggle="collapse" data-bs-target="#collapseBiyantie1" aria-expanded="false"
+                    aria-controls="collapseBiyantie1">
 
-                <!-- Item 1 -->
-                <div class="card plain accordion-item mb-4">
-                  <div class="card-header p-0" id="headingBiyantie1">
-                    <button
-                      class="accordion-button collapsed d-flex align-items-center justify-content-between w-100 px-3 py-2"
-                      type="button" data-bs-toggle="collapse" data-bs-target="#collapseBiyantie1" aria-expanded="false"
-                      aria-controls="collapseBiyantie1"
-                      style="background-color:transparent; box-shadow:none; border:none;">
-
-                      <div class="d-flex align-items-center text-start">
-                        <img src="./assets/img/biyantie.png" alt="Biyantie Logo" class="me-3"
-                          style="width:50px; height:50px; object-fit:cover; border-radius:50%;">
-                        <div>
-                          <span class="fw-bold d-block text-dark">Biyantie</span>
-                          <small class="text-muted d-block">Freelance Web Developer</small>
-                        </div>
+                    <div class="d-flex align-items-center text-start">
+                      <div class="experience-logo-wrapper me-3">
+                        <img src="./assets/img/biyantie.png" alt="Biyantie Logo">
                       </div>
-
-                      <small class="text-muted">August 2025 – Present</small>
-                    </button>
-                  </div>
-
-                  <div id="collapseBiyantie1" class="accordion-collapse collapse" aria-labelledby="headingBiyantie1"
-                    data-bs-parent="#accordionExperience">
-                    <div class="card-body">
-
-                      <p class="fs-14 p-0" style="text-align: justify;">
-                        Converted design mockups into responsive frontend code and implemented backend functionality
-                        using PHP and the Laravel Framework. Developed key pages including Home, Product Catalog,
-                        Product Detail, About, Services, Events, and Contact. Additionally, built a simple CMS to manage
-                        products, categories, events, and media, ensuring the website remains dynamic and scalable.
-                      </p>
+                      <div>
+                        <span class="experience-meta-title d-block">Biyantie</span>
+                        <span class="experience-meta-role d-block">Freelance Web Developer</span>
+                      </div>
                     </div>
 
-                  </div>
+                    <span class="experience-meta-date text-muted">August 2025 – Present</span>
+                  </button>
                 </div>
 
-                <!-- Item 2 -->
-                <div class="card plain accordion-item mb-4">
-                  <div class="card-header p-0" id="headingBiyantie2">
-                    <button
-                      class="accordion-button collapsed d-flex align-items-center justify-content-between w-100 px-3 py-2"
-                      type="button" data-bs-toggle="collapse" data-bs-target="#collapseBiyantie2" aria-expanded="false"
-                      aria-controls="collapseBiyantie2"
-                      style="background-color:transparent; box-shadow:none; border:none;">
-
-                      <div class="d-flex align-items-center text-start">
-                        <img src="./assets/img/cakradata.svg" alt="Biyantie Logo" class="me-3"
-                          style="width:50px; height:50px; object-fit:cover; border-radius:50%;">
-                        <div>
-                          <span class="fw-bold d-block text-dark">Cakradata</span>
-                          <small class="text-muted d-block">Freelance Web Developer</small>
-                        </div>
-                      </div>
-
-                      <small class="text-muted">October 2024 – January 2025</small>
-                    </button>
-                  </div>
-
-                  <div id="collapseBiyantie2" class="accordion-collapse collapse" aria-labelledby="headingBiyantie2"
-                    data-bs-parent="#accordionExperience">
-                    <div class="card-body">
-                      <p class="fs-14" style="text-align: justify;">
-                        Collaborated with UI/UX designers to convert design mockups into functional and responsive
-                        frontend code. Utilized PHP and the Laravel Framework to build a dynamic and scalable website.
-                        Responsible for developing key pages such as Home, Publication, Articles, About, Services, and
-                        Contact. Additionally, built a CMS with features for managing Articles, Publications,
-                        Categories,and more.
-                      </p>
-
-
+                <div id="collapseBiyantie1" class="accordion-collapse collapse" aria-labelledby="headingBiyantie1"
+                  data-bs-parent="#accordionExperience">
+                  <div class="card-body accordion-body">
+                    <ul class="experience-list">
+                      <li>Converted design mockups into fully responsive and interactive frontend layouts using Bootstrap 5.</li>
+                      <li>Implemented robust, secure, and clean backend APIs and business logic using PHP and the Laravel Framework.</li>
+                      <li>Developed core responsive pages including Home, Product Catalog, Product Detail, About, Services, Events, and Contact.</li>
+                      <li>Built a streamlined administration dashboard (CMS) to manage products, categories, dynamic events, and media uploads.</li>
+                    </ul>
+                    <div class="experience-tech-tags">
+                      <span class="tech-tag">PHP</span>
+                      <span class="tech-tag">Laravel</span>
+                      <span class="tech-tag">Filament CMS</span>
+                      <span class="tech-tag">Bootstrap 5</span>
+                      <span class="tech-tag">MySQL</span>
                     </div>
                   </div>
                 </div>
+              </div>
 
-                <!-- Item 3 -->
-                <div class="card plain accordion-item mb-4">
-                  <div class="card-header p-0" id="headingBiyantie3">
-                    <button
-                      class="accordion-button collapsed d-flex align-items-center justify-content-between w-100 px-3 py-2"
-                      type="button" data-bs-toggle="collapse" data-bs-target="#collapseBiyantie3" aria-expanded="false"
-                      aria-controls="collapseBiyantie3"
-                      style="background-color:transparent; box-shadow:none; border:none;">
+              <!-- Item 2 -->
+              <div class="card plain accordion-item mb-4">
+                <div class="card-header p-0" id="headingCakradata2">
+                  <button
+                    class="accordion-button collapsed d-flex align-items-center justify-content-between w-100"
+                    type="button" data-bs-toggle="collapse" data-bs-target="#collapseCakradata2" aria-expanded="false"
+                    aria-controls="collapseCakradata2">
 
-                      <div class="d-flex align-items-center text-start">
-                        <img src="./assets/img/ivosight.jpg" alt="Biyantie Logo" class="me-3"
-                          style="width:50px; height:50px; object-fit:cover; border-radius:50%;">
-                        <div>
-                          <span class="fw-bold d-block text-dark">Ivosight</span>
-                          <small class="text-muted d-block">Intern Frontend Developer</small>
-                        </div>
+                    <div class="d-flex align-items-center text-start">
+                      <div class="experience-logo-wrapper me-3">
+                        <img src="./assets/img/cakradata.svg" alt="Cakradata Logo">
                       </div>
+                      <div>
+                        <span class="experience-meta-title d-block">Cakradata</span>
+                        <span class="experience-meta-role d-block">Freelance Web Developer</span>
+                      </div>
+                    </div>
 
-                      <small class="text-muted">June 2021 - November 2021</small>
-                    </button>
-                  </div>
+                    <span class="experience-meta-date text-muted">October 2024 – January 2025</span>
+                  </button>
+                </div>
 
-                  <div id="collapseBiyantie3" class="accordion-collapse collapse" aria-labelledby="headingBiyantie3"
-                    data-bs-parent="#accordionExperience">
-                    <div class="card-body">
-
-                      <p class="fs-14" style="text-align: justify;">
-                        Worked closely with the design and product teams to implement new features and ensure design
-                        accuracy. Collaborated with UI/UX designers to convert design slices into responsive code, while
-                        also managing and updating marketing content for CS Revolution.
-
-
-
-                      </p>
+                <div id="collapseCakradata2" class="accordion-collapse collapse" aria-labelledby="headingCakradata2"
+                  data-bs-parent="#accordionExperience">
+                  <div class="card-body accordion-body">
+                    <ul class="experience-list">
+                      <li>Collaborated with UI/UX designers to translate complex interface design slices into responsive, high-fidelity code.</li>
+                      <li>Utilized PHP and the Laravel Framework to engineer a dynamic, secure, and performant web platform.</li>
+                      <li>Designed and integrated features for key pages including Home, Publications, Articles, Services, and Contact channels.</li>
+                      <li>Engineered a custom CMS with advanced controls for managing Articles, Publications, Categories, and media tags.</li>
+                    </ul>
+                    <div class="experience-tech-tags">
+                      <span class="tech-tag">PHP</span>
+                      <span class="tech-tag">Laravel</span>
+                      <span class="tech-tag">Filament CMS</span>
+                      <span class="tech-tag">Bootstrap 5</span>
+                      <span class="tech-tag">Relational Database</span>
                     </div>
                   </div>
                 </div>
+              </div>
 
+              <!-- Item 3 -->
+              <div class="card plain accordion-item mb-4">
+                <div class="card-header p-0" id="headingIvosight3">
+                  <button
+                    class="accordion-button collapsed d-flex align-items-center justify-content-between w-100"
+                    type="button" data-bs-toggle="collapse" data-bs-target="#collapseIvosight3" aria-expanded="false"
+                    aria-controls="collapseIvosight3">
+
+                    <div class="d-flex align-items-center text-start">
+                      <div class="experience-logo-wrapper me-3">
+                        <img src="./assets/img/ivosight.jpg" alt="Ivosight Logo">
+                      </div>
+                      <div>
+                        <span class="experience-meta-title d-block">Ivosight</span>
+                        <span class="experience-meta-role d-block">Intern Frontend Developer</span>
+                      </div>
+                    </div>
+
+                    <span class="experience-meta-date text-muted">June 2021 - November 2021</span>
+                  </button>
+                </div>
+
+                <div id="collapseIvosight3" class="accordion-collapse collapse" aria-labelledby="headingIvosight3"
+                  data-bs-parent="#accordionExperience">
+                  <div class="card-body accordion-body">
+                    <ul class="experience-list">
+                      <li>Worked alongside product managers and designer teams to translate visual wireframes into responsive and lightweight layouts.</li>
+                      <li>Executed manual front-end tests and resolved cross-browser rendering inconsistencies to guarantee a seamless user experience.</li>
+                      <li>Maintained, modified, and updated marketing landing page content and assets for the CS Revolution product line.</li>
+                    </ul>
+                    <div class="experience-tech-tags">
+                      <span class="tech-tag">HTML5</span>
+                      <span class="tech-tag">CSS3</span>
+                      <span class="tech-tag">JavaScript</span>
+                      <span class="tech-tag">Bootstrap</span>
+                      <span class="tech-tag">Content Optimization</span>
+                    </div>
+                  </div>
+                </div>
               </div>
 
 
-
-            </div><!-- /.accordion -->
           </div>
         </div>
     </section>
@@ -242,23 +248,27 @@
           <div class="col-12 col-md-6 ">
             <div class="col-lg-12">
               <h3><b>Skill</b></h3>
-              <span class="badge bg-dark rounded-pill">PHP</span>
-              <span class="badge bg-dark rounded-pill">Laravel</span>
-              <span class="badge bg-dark rounded-pill">Codeigniter</span>
-              <span class="badge bg-dark rounded-pill">Git</span>
-              <span class="badge bg-dark rounded-pill">MySQL</span>
-              <span class="badge bg-dark rounded-pill">API</span>
-              <span class="badge bg-dark rounded-pill">Postman API</span>
-              <span class="badge bg-dark rounded-pill">Java</span>
-              <span class="badge bg-dark rounded-pill">Software Testing</span>
-              <span class="badge bg-dark rounded-pill">Selenium</span>
-              <span class="badge bg-dark rounded-pill">Figma</span>
-              <span class="badge bg-dark rounded-pill">Jira</span>
-              <span class="badge bg-dark rounded-pill">HTML</span>
-              <span class="badge bg-dark rounded-pill">CSS</span>
-              <span class="badge bg-dark rounded-pill">Javascript</span>
-              <span class="badge bg-dark rounded-pill">React</span>
-
+              <div class="skills-grid mt-4">
+                <span class="skill-badge">Golang</span>
+                 <span class="skill-badge">Nextjs</span>
+                <span class="skill-badge">PHP</span>
+                <span class="skill-badge">Laravel</span>
+                <span class="skill-badge">Codeigniter</span>
+                <span class="skill-badge">Git</span>
+                <span class="skill-badge">MySQL</span>
+                <span class="skill-badge">REST API</span>
+                <span class="skill-badge">Postman</span>
+                <span class="skill-badge">Payment Gateway</span>
+                <span class="skill-badge">Java</span>
+                <span class="skill-badge">Software Testing</span>
+                <span class="skill-badge">Selenium</span>
+                <span class="skill-badge">Figma</span>
+                <span class="skill-badge">Jira</span>
+                <span class="skill-badge">HTML</span>
+                <span class="skill-badge">CSS</span>
+                <span class="skill-badge">Javascript</span>
+                <span class="skill-badge">React</span>
+              </div>
             </div>
           </div>
         </div>
@@ -288,33 +298,23 @@
                 <h2 class="text-center my-6"> Client Projects</h2>
 
                 <div class="col-12 col-md-6 mb-4">
-                  <div class="card shadow-lg border-0">
-                    <div class="swiper-slide bg-light rounded shadow-lg">
-                      <figure class="rounded mb-6"><img src="./assets/img/web-biyantie.png"
+                  <div class="card project-card-glass">
+                    <div class="swiper-slide">
+                      <figure class="rounded"><img src="./assets/img/web-biyantie.png"
                           srcset="./assets/img/web-biyantie.png" alt="" /><a class="item-link"
                           href="./assets/img/web-biyantie.png" data-glightbox data-gallery="projects-group"><i
                             class="uil uil-focus-add"></i></a></figure>
                       <div class="project-details d-flex justify-content-center flex-column">
                         <div class="post-header ps-2">
-                          <h3 class="post-title h3"><a href="./single-project2.html" class="link-dark">Biyantie Genuine
-                              Leather</a>
-                          </h3>
-                          <p class="mb-0 fs-14 mb-1">Converted design mockups into responsive frontend code and
-                            implemented backend functionality using PHP and the Laravel Framework. Developed key pages
-                            including Home, Product Catalog, Product Detail, About, Services, Events, and Contact.
-                            Additionally, built a simple CMS to manage products, categories, events, and media, ensuring
-                            the website remains dynamic and scalable.</p>
-                          <a href="https://biyantie.id/" target="_blank">
-                            <span class="badge bg-dark rounded-pill">Website</span>
-                          </a>
-                          <nav class="nav social justify-content-start text-start mt-3 mb-5">
-                            <span class="badge bg-pale-ash text-dark rounded-pill">PHP</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill mx-2">Laravel</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Filament</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Bootstrap</span>
-                          </nav>
-                        </div>
-                        <div>
+                          <h3 class="post-title h3"><a href="https://biyantie.id/" target="_blank" class="link-dark">Biyantie Genuine Leather</a></h3>
+                          <p class="mb-0">Converted design mockups into responsive frontend code and implemented backend functionality using PHP and the Laravel Framework. Developed key pages including Home, Product Catalog, Product Detail, About, Services, Events, and Contact. Additionally, built a simple CMS to manage products, categories, events, and media.</p>
+                          <a href="https://biyantie.id/" target="_blank" class="badge-category mt-3">Website</a>
+                          <div class="project-tech-tags">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">Filament CMS</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -322,95 +322,46 @@
                 </div>
 
                 <div class="col-12 col-md-6 mb-4">
-                  <div class="card shadow-lg border-0">
-                    <div class="swiper-slide bg-light rounded shadow-lg">
-                      <figure class="rounded mb-6"><img src="./assets/img/cakradata.png"
+                  <div class="card project-card-glass">
+                    <div class="swiper-slide">
+                      <figure class="rounded"><img src="./assets/img/cakradata.png"
                           srcset="./assets/img/cakradata.png" alt="" /><a class="item-link"
                           href="./assets/img/cakradata.png" data-glightbox data-gallery="projects-group"><i
                             class="uil uil-focus-add"></i></a></figure>
                       <div class="project-details d-flex justify-content-center flex-column">
                         <div class="post-header ps-2">
-                          <h3 class="post-title h3"><a href="./single-project2.html" class="link-dark">Cakradata</a>
-                          </h3>
-                          <p class="mb-0 fs-14 mb-1">Collaborated with UI/UX designers to convert design mockups into
-                            functional
-                            and responsive frontend code. Utilized PHP and the Laravel Framework to build a dynamic and
-                            scalable website. Responsible for developing key pages such as Home, Publication, Articles,
-                            About, Services, and Contact. Additionally, built a CMS with features for managing Articles,
-                            Publications, Categories,and more.</p>
-                          <a href="https://cakradata.id/" target="_blank">
-                            <span class="badge bg-dark rounded-pill">Website</span>
-                          </a>
-                          <nav class="nav social justify-content-start text-start mt-3 mb-5">
-                            <span class="badge bg-pale-ash text-dark rounded-pill">PHP</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill mx-2">Laravel</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Filament</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Bootstrap</span>
-                          </nav>
-                        </div>
-                        <div>
+                          <h3 class="post-title h3"><a href="https://cakradata.id" class="link-dark">Cakradata</a></h3>
+                          <p class="mb-0">Collaborated with UI/UX designers to convert design mockups into functional and responsive frontend code. Utilized PHP and the Laravel Framework to build a dynamic and scalable website. Responsible for developing key pages such as Home, Publication, Articles, About, Services, and Contact. Additionally, built a CMS with features for managing Articles, Publications, Categories.</p>
+                          <a href="https://cakradata.id/" target="_blank" class="badge-category mt-3">Website</a>
+                          <div class="project-tech-tags">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">Filament CMS</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                          </div>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
 
-                <!-- <div class="col-12 col-md-6 mb-4">
-                  <div class="card shadow-lg border-0">
-                    <div class="swiper-slide bg-light rounded shadow-lg">
-                      <figure class="rounded mb-6"><img src="./assets/img/waba.png" srcset="./assets/img/waba.png"
-                          alt="" /><a class="item-link" href="./assets/img/waba.png" data-glightbox
-                          data-gallery="projects-group"><i class="uil uil-focus-add"></i></a></figure>
-                      <div class="project-details d-flex justify-content-center flex-column">
-                        <div class="post-header ps-2">
-                          <h3 class="post-title h3"><a href="./single-project2.html" class="link-dark">WABA</a>
-                          </h3>
-                          <p class="mb-0 fs-14 mb-1">Developed a landing page for the WhatsApp Business API using PHP
-                            and the Laravel Framework to ensure a dynamic and scalable website. Collaborated with a
-                            UI/UX designer to translate design mockups into responsive and functional code. <br> <br>
-                          </p>
-                          <a href="" target="_blank">
-                            <span class="badge bg-dark rounded-pill">Microsite</span>
-                          </a>
-                          <nav class="nav social justify-content-start text-start mt-3 mb-5">
-                            <span class="badge bg-pale-ash text-dark rounded-pill">PHP</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill mx-2">Laravel</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Bootstrap</span>
-                          </nav>
-                        </div>
-                        <div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div> -->
-
-
                 <div class="col-12 col-md-6 mb-4">
-                  <div class="card shadow-lg border-0">
-                    <div class="swiper-slide bg-light rounded shadow-lg">
-                      <figure class="rounded mb-6"><img src="./assets/img/csrevo.png" srcset="./assets/img/csrevo.png"
+                  <div class="card project-card-glass">
+                    <div class="swiper-slide">
+                      <figure class="rounded"><img src="./assets/img/csrevo.png" srcset="./assets/img/csrevo.png"
                           alt="" /><a class="item-link" href="./assets/img/csrevo.png" data-glightbox
                           data-gallery="projects-group"><i class="uil uil-focus-add"></i></a></figure>
                       <div class="project-details d-flex justify-content-center flex-column">
                         <div class="post-header ps-2">
-                          <h3 class="post-title h3"><a href="./single-project2.html" class="link-dark">CS Revolution</a>
-                          </h3>
-                          <p class="mb-0 fs-14 mb-1">Worked closely with the design and product teams to develop and
-                            enhance web features. Collaborated with UI/UX designers to translate design mockups into
-                            responsive code, and assisted in updating and replacing marketing content for CS Revolution
-                          </p>
-                          <a href="" target="_blank">
-                            <span class="badge bg-dark rounded-pill">Microsite</span>
-                          </a>
-                          <nav class="nav social justify-content-start text-start mt-3 mb-5">
-                            <span class="badge bg-pale-ash text-dark rounded-pill">HTML</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill mx-2">CSS</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Javascript</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Bootstrap</span>
-                          </nav>
-                        </div>
-                        <div>
+                          <h3 class="post-title h3"><a href="./single-project2.html" class="link-dark">CS Revolution</a></h3>
+                          <p class="mb-0">Worked closely with the design and product teams to develop and enhance web features. Collaborated with UI/UX designers to translate design mockups into responsive code, and assisted in updating and replacing marketing content for CS Revolution.</p>
+                          <a href="" target="_blank" class="badge-category mt-3">Microsite</a>
+                          <div class="project-tech-tags">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -420,31 +371,22 @@
                 <h2 class="text-center my-6"> My Own Projects</h2>
 
                 <div class="col-12 col-md-6 mb-4">
-                  <div class="card shadow-lg border-0">
-                    <div class="swiper-slide bg-light rounded shadow-lg">
-                      <figure class="rounded mb-6"><img src="./assets/img/dragonball.png"
+                  <div class="card project-card-glass">
+                    <div class="swiper-slide">
+                      <figure class="rounded"><img src="./assets/img/dragonball.png"
                           srcset="./assets/img/dragonball.png" alt="" /><a class="item-link"
                           href="./assets/img/dragonball.png" data-glightbox data-gallery="projects-group"><i
                             class="uil uil-focus-add"></i></a></figure>
                       <div class="project-details d-flex justify-content-center flex-column">
                         <div class="post-header ps-2">
-                          <h3 class="post-title h3"><a href="./single-project2.html" class="link-dark"> React ConsumeAPI</a>
-                          </h3>
-                          <p class="mb-0 fs-14 mb-1">DragonBall Characters — React ConsumeAPI is a web application built
-                            with React.js that dynamically displays characters from the Dragon Ball universe using
-                            real-time data fetched from the DragonBall API
-                            . The project demonstrates API integration, dynamic rendering, and component-based
-                            architecture in React. It features a responsive design, clean UI, and smooth data handling through fetch or axios.</p>
-                          <a href="https://github.com/daudprayoga/react-consumeapi" target="_blank">
-                            <span class="badge bg-dark rounded-pill">Website</span>
-                          </a>
-                          <nav class="nav social justify-content-start text-start mt-3 mb-5">
-                            <span class="badge bg-pale-ash text-dark rounded-pill">React</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Bootstrap</span>
-                             <span class="badge bg-pale-ash text-dark rounded-pill">API</span>
-                          </nav>
-                        </div>
-                        <div>
+                          <h3 class="post-title h3"><a href="./single-project2.html" class="link-dark">React ConsumeAPI</a></h3>
+                          <p class="mb-0">DragonBall Characters — React ConsumeAPI is a web application built with React.js that dynamically displays characters from the Dragon Ball universe using real-time data fetched from the DragonBall API. The project features a responsive design, clean UI, and smooth data handling through fetch or axios.</p>
+                          <a href="https://github.com/daudprayoga/react-consumeapi" target="_blank" class="badge-category mt-3">Website</a>
+                          <div class="project-tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                            <span class="tech-tag">API Integration</span>
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -452,33 +394,23 @@
                 </div>
 
                 <div class="col-12 col-md-6 mb-4">
-                  <div class="card shadow-lg border-0">
-                    <div class="swiper-slide bg-light rounded shadow-lg">
-                      <figure class="rounded mb-6"><img src="./assets/img/kornelius.png"
+                  <div class="card project-card-glass">
+                    <div class="swiper-slide">
+                      <figure class="rounded"><img src="./assets/img/kornelius.png"
                           srcset="./assets/img/kornelius.png" alt="" /><a class="item-link"
                           href="./assets/img/kornelius.png" data-glightbox data-gallery="projects-group"><i
                             class="uil uil-focus-add"></i></a></figure>
                       <div class="project-details d-flex justify-content-center flex-column">
                         <div class="post-header ps-2">
-                          <h3 class="post-title h3"><a href="./single-project2.html" class="link-dark">GPIB
-                              Kornelius</a>
-                          </h3>
-                          <p class="mb-0 fs-14 mb-1">Designed and developed a church website with features for weekly
-                            bulletins, worship schedules, and congregation updates. Built with PHP and Laravel, the
-                            platform includes an admin panel for managing announcements, events, and worship content
-                            easily. <br> <br> <br><br><br>
-                          </p>
-                          <a href="" target="_blank">
-                            <span class="badge bg-dark rounded-pill">Website</span>
-                          </a>
-                          <nav class="nav social justify-content-start text-start mt-3 mb-5">
-                            <span class="badge bg-pale-ash text-dark rounded-pill">PHP</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill mx-2">Laravel</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Filament</span>
-                            <span class="badge bg-pale-ash text-dark rounded-pill">Bootstrap</span>
-                          </nav>
-                        </div>
-                        <div>
+                          <h3 class="post-title h3"><a href="./single-project2.html" class="link-dark">GPIB Kornelius</a></h3>
+                          <p class="mb-0">Designed and developed a church website with features for weekly bulletins, worship schedules, and congregation updates. Built with PHP and Laravel, the platform includes an admin panel for managing announcements, events, and worship content easily.</p>
+                          <a href="" target="_blank" class="badge-category mt-3">Website</a>
+                          <div class="project-tech-tags">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">Filament CMS</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                          </div>
                         </div>
                       </div>
                     </div>

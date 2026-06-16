@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 2000" preserveAspectRatio="none" width="100%" height="100%">
+  <defs>
+    <!-- Premium drop shadow filter for organic paper cut-out layers -->
+    <filter id="paperShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020818" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <!-- Base Layer: Deepest dark blue in the canyon river -->
+  <rect width="1000" height="2000" fill="#082144" />
+
+  <!-- Canyon Winding Pools (Contour Circles in the deep channel) -->
+  <!-- Pool 1: Upper center -->
+  <circle cx="380" cy="520" r="70" fill="#030d1d" />
+  <circle cx="380" cy="520" r="50" fill="#05152b" />
+  <circle cx="380" cy="520" r="25" fill="#0e3768" />
+
+  <!-- Pool 2: Lower center -->
+  <circle cx="640" cy="1320" r="85" fill="#030d1d" />
+  <circle cx="640" cy="1320" r="60" fill="#05152b" />
+  <circle cx="640" cy="1320" r="30" fill="#0e3768" />
+
+  <!-- LAYER 1 (Rich Navy) -->
+  <!-- Left Layer 1 -->
+  <path d="M 0,0 L 520,0 C 450,300 500,500 380,750 C 250,1000 380,1200 480,1450 C 580,1700 400,1850 350,2000 L 0,2000 Z" fill="#11447c" filter="url(#paperShadow)" />
+  <!-- Right Layer 1 -->
+  <path d="M 1000,0 L 720,0 C 650,300 750,550 550,850 C 420,1100 620,1350 720,1600 C 800,1800 700,1900 750,2000 L 1000,2000 Z" fill="#11447c" filter="url(#paperShadow)" />
+
+  <!-- LAYER 2 (Deep Blue) -->
+  <!-- Left Layer 2 -->
+  <path d="M 0,0 L 450,0 C 380,300 420,500 310,750 C 180,1000 300,1200 410,1450 C 510,1700 320,1850 280,2000 L 0,2000 Z" fill="#18589c" filter="url(#paperShadow)" />
+  <!-- Right Layer 2 -->
+  <path d="M 1000,0 L 790,0 C 720,300 820,550 620,850 C 490,1100 690,1350 790,1600 C 870,1800 770,1900 820,2000 L 1000,2000 Z" fill="#18589c" filter="url(#paperShadow)" />
+
+  <!-- LAYER 3 (Vibrant Ocean Blue) -->
+  <!-- Left Layer 3 -->
+  <path d="M 0,0 L 380,0 C 310,300 340,500 240,750 C 110,1000 220,1200 340,1450 C 440,1700 240,1850 210,2000 L 0,2000 Z" fill="#206dbb" filter="url(#paperShadow)" />
+  <!-- Right Layer 3 -->
+  <path d="M 1000,0 L 860,0 C 790,300 890,550 690,850 C 560,1100 760,1350 860,1600 C 940,1800 840,1900 890,2000 L 1000,2000 Z" fill="#206dbb" filter="url(#paperShadow)" />
+
+  <!-- LAYER 4 (Bright Ocean Blue) -->
+  <!-- Left Layer 4 -->
+  <path d="M 0,0 L 310,0 C 240,300 260,500 170,750 C 40,1000 140,1200 270,1450 C 370,1700 160,1850 140,2000 L 0,2000 Z" fill="#2d83da" filter="url(#paperShadow)" />
+  <!-- Right Layer 4 -->
+  <path d="M 1000,0 L 930,0 C 860,300 960,550 760,850 C 630,1100 830,1350 930,1600 C 1000,1800 910,1900 960,2000 L 1000,2000 Z" fill="#2d83da" filter="url(#paperShadow)" />
+
+  <!-- LAYER 5 (Soft Sky Blue) -->
+  <!-- Left Layer 5 -->
+  <path d="M 0,0 L 240,0 C 170,300 180,500 100,750 C -30,1000 60,1200 200,1450 C 300,1700 80,1850 70,2000 L 0,2000 Z" fill="#459bf2" filter="url(#paperShadow)" />
+  <!-- Right Layer 5 -->
+  <path d="M 1000,0 L 980,0 C 930,300 999,550 830,850 C 700,1100 900,1350 985,1600 C 1010,1800 970,1900 1000,2000 Z" fill="#459bf2" filter="url(#paperShadow)" />
+
+  <!-- LAYER 6 (Bright Sky Blue) -->
+  <!-- Left Layer 6 -->
+  <path d="M 0,0 L 170,0 C 100,300 110,500 40,750 C -90,1000 -10,1200 130,1450 C 230,1700 10,1850 0,2000 Z" fill="#62acfc" filter="url(#paperShadow)" />
+  <!-- Right Layer 6 -->
+  <path d="M 1000,0 L 999,0 C 980,300 999,550 900,850 C 770,1100 960,1350 999,1600 Z" fill="#62acfc" filter="url(#paperShadow)" />
+
+  <!-- LAYER 7 (Lightest Ice Blue) -->
+  <!-- Left Layer 7 -->
+  <path d="M 0,0 L 100,0 C 40,300 50,500 0,750 Z" fill="#7fc0ff" filter="url(#paperShadow)" />
+  <path d="M 0,1200 C -40,1350 50,1500 60,2000 L 0,2000 Z" fill="#7fc0ff" filter="url(#paperShadow)" />
+  <!-- Right Layer 7 -->
+  <path d="M 1000,0 L 999,0 C 995,300 999,550 970,850 C 850,1100 995,1350 999,1600 Z" fill="#7fc0ff" filter="url(#paperShadow)" />
+</svg>

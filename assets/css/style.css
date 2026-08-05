@@ -416,7 +416,8 @@ select:disabled {
 [type=reset],
 [type=submit],
 button {
-  -webkit-appearance: button
+  -webkit-appearance: button;
+  appearance: button;
 }
 
 [type=button]:not(:disabled),
@@ -477,7 +478,8 @@ legend+* {
 
 [type=search] {
   outline-offset: -2px;
-  -webkit-appearance: textfield
+  -webkit-appearance: textfield;
+  appearance: textfield;
 }
 
 ::-webkit-search-decoration {
@@ -3998,7 +4000,7 @@ textarea.form-control-lg {
   -moz-appearance: none;
   appearance: none;
   -webkit-print-color-adjust: exact;
-  color-adjust: exact
+  print-color-adjust: exact;
 }
 
 .form-check-input[type=checkbox] {
@@ -26637,7 +26639,8 @@ figure img {
   height: auto;
   width: 100%;
   max-width: 100%;
-  -webkit-mask-size: auto auto
+  -webkit-mask-size: auto auto;
+  mask-size: auto auto;
 }
 
 .img-mask.mask-1 img {
@@ -29422,6 +29425,7 @@ mark.doc {
 
 .text-gradient {
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block
 }
@@ -31315,7 +31319,8 @@ mark.doc {
 input,
 select,
 textarea {
-  -webkit-appearance: none !important
+  -webkit-appearance: none !important;
+  appearance: none !important;
 }
 
 .form-floating>label {
@@ -34465,6 +34470,7 @@ button:focus {
 .btn-outline-gradient span {
   color: #343f52;
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent
 }
 
@@ -34472,6 +34478,7 @@ button:focus {
   color: #fff;
   background: 0 0;
   -webkit-background-clip: unset;
+  background-clip: unset;
   -webkit-text-fill-color: unset
 }
 
@@ -39678,6 +39685,7 @@ button.hamburger:before {
 
 .swiper-controls .swiper-pagination .swiper-pagination-bullet {
   -webkit-backface-visibility: visible;
+  backface-visibility: visible;
   transition: all .2s ease-in-out;
   position: relative;
   display: inline-block;
@@ -39714,6 +39722,7 @@ button.hamburger:before {
 
 .swiper-container {
   -webkit-user-select: none;
+  user-select: none;
   position: relative;
   z-index: 10 !important
 }
@@ -40597,7 +40606,6 @@ img.svg-inject {
 [class*=" uil-"],
 [class^=icn-],
 [class^=uil-] {
-  speak: none;
   font-style: normal;
   font-weight: 400;
   font-variant: normal;
@@ -45862,6 +45870,7 @@ figure.overlay img {
   overflow: hidden;
   -webkit-backface-visibility: hidden;
   -moz-backface-visibility: hidden;
+  backface-visibility: hidden;
   transform: translateY(0)
 }
 
@@ -46001,6 +46010,7 @@ figure.overlay img {
 .lift {
   -webkit-backface-visibility: hidden;
   -moz-backface-visibility: hidden;
+  backface-visibility: hidden;
   transform: translateY(0);
   transition: all .3s ease
 }

@@ -48092,17 +48092,17 @@ footer.bg-dark.angled.upper-start:before {
   color: #3f78e0;
 }
 
-/* Global Background and Dark Mode Inversion Styles */
+/* Clean & Neat Light Background System */
 body {
-  background-image: url('../img/bg-topographic.svg') !important;
-  background-size: cover !important;
-  background-position: center !important;
+  background: #f8fafc !important;
+  background-image: radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.03) 0px, transparent 50%),
+                    radial-gradient(at 100% 0%, rgba(59, 130, 246, 0.05) 0px, transparent 50%),
+                    radial-gradient(at 50% 100%, rgba(241, 245, 249, 0.5) 0px, transparent 50%) !important;
   background-attachment: fixed !important;
-  background-repeat: no-repeat !important;
-  color: rgba(255, 255, 255, 0.8) !important;
+  color: #334155 !important;
 }
 
-/* Make sections transparent to expose background image */
+/* Make sections transparent to expose ambient light background */
 .wrapper.bg-light,
 .wrapper.bg-gray,
 .wrapper {
@@ -48110,7 +48110,7 @@ body {
   background-image: none !important;
 }
 
-/* Heading & Text contrast styling */
+/* Heading & Text contrast styling for light mode */
 h1,
 h2,
 h3,
@@ -48127,68 +48127,61 @@ h6,
 .experience-meta-title,
 .info h1,
 .info p {
-  color: #ffffff !important;
+  color: #0f172a !important;
 }
 
 p,
 .text-justify,
 .text-center {
-  color: rgba(255, 255, 255, 0.8) !important;
+  color: #475569 !important;
 }
 
 .text-muted,
 .experience-meta-date,
 .experience-meta-role {
-  color: rgba(255, 255, 255, 0.55) !important;
+  color: #64748b !important;
 }
 
-/* Accordion cards dark-glass upgrade */
+/* Accordion cards clean light-glass style */
 .experience-accordion .accordion-item {
-  background: rgba(15, 23, 42, 0.45) !important;
-  backdrop-filter: blur(15px);
-  -webkit-backdrop-filter: blur(15px);
-  border: 1px solid rgba(255, 255, 255, 0.12) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.1),
-    0 4px 15px rgba(0, 0, 0, 0.15) !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8) !important;
+  box-shadow: 0 4px 20px rgba(148, 163, 184, 0.08) !important;
 }
 
 .experience-accordion .accordion-item:hover {
-  background: rgba(15, 23, 42, 0.6) !important;
-  border-color: rgba(96, 165, 250, 0.4) !important;
-  box-shadow:
-    0 12px 35px rgba(0, 0, 0, 0.25),
-    0 1px 3px rgba(96, 165, 250, 0.1) !important;
+  background: #ffffff !important;
+  border-color: rgba(63, 120, 224, 0.3) !important;
+  box-shadow: 0 10px 30px rgba(63, 120, 224, 0.12) !important;
 }
 
 .experience-accordion .accordion-item:has(.accordion-collapse.show) {
-  background: rgba(15, 23, 42, 0.75) !important;
-  border-color: rgba(96, 165, 250, 0.5) !important;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3) !important;
+  background: #ffffff !important;
+  border-color: rgba(63, 120, 224, 0.4) !important;
+  box-shadow: 0 12px 35px rgba(63, 120, 224, 0.14) !important;
 }
 
 .experience-accordion .accordion-button:not(.collapsed) {
-  color: #60a5fa !important;
+  color: #2563eb !important;
 }
 
-/* Invert default Bootstrap black chevron to white */
 .experience-accordion .accordion-button::after {
-  filter: brightness(0) invert(1) !important;
+  filter: none !important;
 }
 
 .experience-list li {
-  color: rgba(255, 255, 255, 0.8) !important;
+  color: #475569 !important;
 }
 
-/* Project cards dark-glass upgrade */
+/* Project cards clean light-glass style */
 .project-card-glass {
-  background: rgba(15, 23, 42, 0.45) !important;
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.1) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.1),
-    0 12px 35px rgba(0, 0, 0, 0.2) !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(226, 232, 240, 0.8) !important;
+  box-shadow: 0 10px 30px rgba(148, 163, 184, 0.08) !important;
   padding: 24px !important;
   border-radius: 16px !important;
   height: 100% !important;
@@ -48229,23 +48222,21 @@ p,
 }
 
 .project-card-glass .post-title a {
-  color: #ffffff !important;
+  color: #0f172a !important;
 }
 
 .project-card-glass:hover {
-  background: rgba(15, 23, 42, 0.6) !important;
-  border-color: rgba(96, 165, 250, 0.4) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.15),
-    0 20px 45px rgba(0, 0, 0, 0.3) !important;
+  background: #ffffff !important;
+  border-color: rgba(63, 120, 224, 0.3) !important;
+  box-shadow: 0 16px 40px rgba(63, 120, 224, 0.12) !important;
 }
 
 .project-card-glass:hover .post-title a {
-  color: #60a5fa !important;
+  color: #2563eb !important;
 }
 
 .project-card-glass p {
-  color: rgba(255, 255, 255, 0.8) !important;
+  color: #475569 !important;
   margin-bottom: 16px !important;
   font-size: 0.8rem !important;
   line-height: 1.6 !important;
@@ -48267,22 +48258,17 @@ p,
   margin-bottom: 16px !important;
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
   
-  /* Matches skill-badge style */
-  background: rgba(255, 255, 255, 0.08) !important;
-  border: 1px solid rgba(255, 255, 255, 0.15) !important;
-  color: #ffffff !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.1),
-    0 4px 10px rgba(0, 0, 0, 0.1) !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #1e293b !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04) !important;
 }
 
 .project-card-glass .badge-category:hover {
-  background: rgba(255, 255, 255, 0.2) !important;
-  border-color: rgba(96, 165, 250, 0.4) !important;
-  color: #60a5fa !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-    0 8px 20px rgba(96, 165, 250, 0.2) !important;
+  background: #f1f5f9 !important;
+  border-color: rgba(63, 120, 224, 0.4) !important;
+  color: #2563eb !important;
+  box-shadow: 0 4px 12px rgba(63, 120, 224, 0.12) !important;
   transform: translateY(-2px) scale(1.03) !important;
 }
 
@@ -48294,23 +48280,19 @@ p,
   padding-top: 12px !important;
 }
 
-/* Skill badges dark-glass style */
+/* Skill badges clean style */
 .skill-badge {
-  background: rgba(255, 255, 255, 0.08) !important;
-  border: 1px solid rgba(255, 255, 255, 0.15) !important;
-  color: #ffffff !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.1),
-    0 4px 10px rgba(0, 0, 0, 0.1) !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #1e293b !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04) !important;
 }
 
 .skill-badge:hover {
-  background: rgba(255, 255, 255, 0.2) !important;
-  border-color: rgba(96, 165, 250, 0.4) !important;
-  color: #60a5fa !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-    0 8px 20px rgba(96, 165, 250, 0.2) !important;
+  background: #f1f5f9 !important;
+  border-color: rgba(63, 120, 224, 0.4) !important;
+  color: #2563eb !important;
+  box-shadow: 0 4px 12px rgba(63, 120, 224, 0.12) !important;
 }
 
 .experience-tech-tags .tech-tag,
@@ -48320,42 +48302,38 @@ p,
   border-radius: 8px !important;
   font-weight: 600 !important;
   transition: all 0.3s ease !important;
-  background: rgba(96, 165, 250, 0.12) !important;
-  color: #93c5fd !important;
-  border: 1px solid rgba(96, 165, 250, 0.2) !important;
+  background: rgba(63, 120, 224, 0.08) !important;
+  color: #2563eb !important;
+  border: 1px solid rgba(63, 120, 224, 0.18) !important;
 }
 
 .experience-tech-tags .tech-tag:hover,
 .project-card-glass .project-tech-tags .tech-tag:hover {
-  background: rgba(96, 165, 250, 0.22) !important;
-  border-color: rgba(96, 165, 250, 0.4) !important;
-  color: #ffffff !important;
+  background: rgba(63, 120, 224, 0.18) !important;
+  border-color: rgba(63, 120, 224, 0.35) !important;
+  color: #1d4ed8 !important;
   transform: translateY(-1px) !important;
 }
 
-/* Floating social bubbles dark-glass upgrade */
+/* Floating social bubbles clean style */
 .social-bubbles {
-  background: linear-gradient(135deg, rgba(15, 23, 42, 0.5) 0%, rgba(15, 23, 42, 0.2) 100%) !important;
-  border: 1px solid rgba(255, 255, 255, 0.15) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.1),
-    0 12px 35px rgba(0, 0, 0, 0.25) !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(226, 232, 240, 0.8) !important;
+  box-shadow: 0 8px 30px rgba(148, 163, 184, 0.15) !important;
 }
 
 .social-bubbles a {
-  color: #ffffff !important;
-  background: rgba(255, 255, 255, 0.1) !important;
-  border: 1px solid rgba(255, 255, 255, 0.1) !important;
-  box-shadow:
-    0 2px 4px rgba(0, 0, 0, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.15) !important;
+  color: #334155 !important;
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04) !important;
 }
 
 .social-bubbles a:hover {
-  background: rgba(255, 255, 255, 0.3) !important;
-  border-color: rgba(255, 255, 255, 0.5) !important;
+  background: #2563eb !important;
+  border-color: #2563eb !important;
   color: #ffffff !important;
-  box-shadow:
-    0 12px 24px rgba(0, 0, 0, 0.25),
-    inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25) !important;
 }
